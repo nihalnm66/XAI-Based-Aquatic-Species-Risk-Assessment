@@ -1,6 +1,6 @@
 # 🌊 An XAI-Based Conservation Framework for Identifying Aquatic Species under Risk in Natural Ecosystems
 
-An end-to-end intelligent system for detecting aquatic species and marine debris in underwater imagery, then estimating species/debris interaction risk. The production runtime combines a Java Spring Boot API with a Python preprocessing and **INT8 ONNX Runtime** inference pipeline.
+An end-to-end intelligent system for detecting aquatic species and marine debris in underwater imagery, then estimating species/debris interaction risk. The production runtime combines a Java Spring Boot API with a Python preprocessing and **INT8 ONNX Runtime** inference Pipeline.
 
 ---
 

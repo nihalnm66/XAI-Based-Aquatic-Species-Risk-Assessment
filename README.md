@@ -24,7 +24,7 @@ Underwater photography and videography suffer from severe optical degradation ca
 
 Without targeted enhancement, standard object detection models experience massive performance drops due to obscured edges and distorted textures. This project solves this challenge by decoupling **image enhancement** from **object detection**, passing optimized visual data into exported YOLO11 models.
 
----
+-----
 
 ## 🛠️ Phase 1: Preprocessing & Enhancement Pipeline
 
@@ -41,7 +41,7 @@ Implemented via Python, OpenCV, and NumPy inside Google Colab (`Debris_Train.ipy
 
 * **Total Processed Volume:** **5,130 raw underwater images** successfully enhanced across training, validation, and test splits.
 
----
+-----
 
 ## 🚀 Phase 2: Model Training & Architecture
 
@@ -55,7 +55,7 @@ The training pipeline uses **YOLO11m (Medium)** for debris detection and a YOLO1
   * **Batch Size:** 16
   * **Dataset Configuration:** `/content/preprocessed_dataset/data.yaml` (15 specialized marine debris classes)
 
----
+-----
 
 ## 📊 Phase 3: Model Evaluation & Performance Metrics
 
